@@ -1,0 +1,6 @@
+{
+  "name": "Meezan Bank Internet Banking",
+  "description": "Exact replica of Meezan Bank Internet Banking portal and announcement page with interactive navigation, branch locator, Internet Banking login, media centre, and MeezanGPT assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
